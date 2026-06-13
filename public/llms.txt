@@ -1,0 +1,22 @@
+# RideQuetta
+
+> RideQuetta is Quetta's first dedicated rickshaw booking platform — passengers match with verified rickshaw drivers across the city, see upfront fares, and track every ride in real time.
+
+## Pages
+
+- [Home](/): Book a rickshaw anywhere in Quetta with upfront fares and verified drivers.
+- [Book a ride](/book-ride): Enter pickup and destination, choose standard, shared, or premium, and see the fare before confirming.
+- [Become a driver](/driver-register): Register as a RideQuetta driver — submit CNIC, license, and vehicle details.
+- [Driver benefits](/driver-benefits): Steady ride requests, weekly Friday payouts, and zero-commission first month.
+- [About](/about): Why RideQuetta exists and the team building it in Quetta.
+- [Safety](/safety): Verified drivers, two-way ratings, live trip sharing, 24/7 SOS, and masked phone numbers.
+- [FAQ](/faq): Common questions on bookings, fares, payments, cancellations, and driver verification.
+- [Help center](/help): Support articles for riders and drivers.
+- [Blog](/blog): Product updates, fare guides, and stories from Quetta's rickshaw community.
+- [Careers](/careers): Open roles in engineering, operations, and community.
+- [Contact](/contact): Reach the RideQuetta team in Quetta by email, phone, or support form.
+
+## Optional
+
+- [Privacy](/privacy): How we collect, use, and protect your data.
+- [Terms](/terms): Terms governing use of the RideQuetta platform.
